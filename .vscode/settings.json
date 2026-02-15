@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Program Files\\Java\\jdk-21.0.10\\lib\\jlayer-1.0.1.jar"
+    ]
+}
